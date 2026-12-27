@@ -1,0 +1,12 @@
+stage,n
+Source table (Average SSC data.xlsx),1272
+  removed: sporadic/discontinuous record (ln_ssc_mean coded 0),-124
+"Remaining after 1,272 -> 1,148",1148
+"  removed: outside CONUS (Alaska, Hawaii, Puerto Rico)",-51
+"Remaining after 1,148 -> 1,097",1097
+  removed: 20% of the mainstem is shorter than its first flowline segment,-1
+  removed: NLDI could not trace the mainstem (HTTP 404),-41
+  removed: mainstem shorter than 5 km,-37
+"Remaining after 1,097 -> 1,018",1018
+  removed: missing soil data in the near-channel extraction,-11
+"Remaining after 1,018 -> 1,007",1007
